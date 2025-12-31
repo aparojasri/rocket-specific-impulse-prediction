@@ -2,7 +2,7 @@
 
 ### 🎯 Project Overview
 This project addresses a critical bottleneck in aerospace propulsion design: the high computational cost of running High-Fidelity CFD simulations. 
-
+live demo: https://rocket-specific-impulse-prediction-gomstkpm4rrdbmjb2jf37l.streamlit.app/
 By training a **Machine Learning Surrogate Model** (XGBoost) on data generated from **NASA CEA** (Chemical Equilibrium with Applications), this tool allows propulsion engineers to:
 1.  **Predict Specific Impulse ($I_{sp}$)** in milliseconds rather than hours.
 2.  **Optimize Design Parameters** (Mixture Ratio, Nozzle Geometry) automatically using Differential Evolution algorithms.
